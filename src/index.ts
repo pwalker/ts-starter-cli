@@ -1,1 +1,1 @@
-export { formatGreeting } from "./utils";
+export { formatGreeting } from "@/utils";

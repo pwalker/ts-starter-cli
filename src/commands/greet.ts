@@ -1,9 +1,9 @@
 import { setTimeout } from "node:timers/promises";
 import ora from "ora";
 import { green, bold, dim } from "yoctocolors";
-import { formatGreeting } from "../utils";
-import { loadConfig } from "../config";
-import { defineSubcommand } from "./_shared";
+import { formatGreeting } from "@/utils";
+import { loadConfig } from "@/config";
+import { defineSubcommand } from "@/commands/_shared";
 
 export default defineSubcommand({
   meta: {

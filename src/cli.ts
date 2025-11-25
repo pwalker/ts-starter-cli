@@ -1,7 +1,7 @@
 import { defineCommand, runMain } from "citty";
-import greet from "./commands/greet";
-import doctor from "./commands/doctor";
-import { sharedArgs } from "./commands/_shared";
+import greet from "@/commands/greet";
+import doctor from "@/commands/doctor";
+import { sharedArgs } from "@/commands/_shared";
 
 const main = defineCommand({
   meta: {

@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { formatGreeting } from "./utils";
+import { formatGreeting } from "@/utils";
 
 describe("formatGreeting", () => {
   it("should format a greeting with the given name", () => {

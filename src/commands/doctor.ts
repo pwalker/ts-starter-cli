@@ -1,6 +1,6 @@
 import { bold, dim, green, yellow } from "yoctocolors";
-import { APP_NAME, loadConfig, xdgConfigFile } from "../config";
-import { defineSubcommand } from "./_shared";
+import { APP_NAME, loadConfig, xdgConfigFile } from "@/config";
+import { defineSubcommand } from "@/commands/_shared";
 
 export default defineSubcommand({
   meta: {
