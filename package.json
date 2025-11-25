@@ -46,6 +46,9 @@
   },
   "dependencies": {
     "citty": "^0.1.6",
+    "cosmiconfig": "^9.0.0",
+    "defu": "^6.1.4",
+    "env-paths": "^3.0.0",
     "ora": "^9.0.0",
     "yoctocolors": "^2.1.2"
   }

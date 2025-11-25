@@ -7,6 +7,11 @@ export const sharedArgs = {
     description: "Enable verbose output",
     default: false,
   },
+  config: {
+    type: "string",
+    alias: "c",
+    description: "Path to config file",
+  },
 } satisfies ArgsDef;
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

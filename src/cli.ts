@@ -1,5 +1,6 @@
 import { defineCommand, runMain } from "citty";
 import greet from "./commands/greet";
+import doctor from "./commands/doctor";
 import { sharedArgs } from "./commands/_shared";
 
 const main = defineCommand({
@@ -11,6 +12,7 @@ const main = defineCommand({
   args: sharedArgs,
   subCommands: {
     greet,
+    doctor,
   },
 });
 
