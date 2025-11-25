@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { defineCommand, runMain } from "citty";
 import greet from "@/commands/greet";
 import doctor from "@/commands/doctor";

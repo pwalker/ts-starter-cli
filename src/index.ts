@@ -1,1 +1,0 @@
-export { formatGreeting } from "@/utils";

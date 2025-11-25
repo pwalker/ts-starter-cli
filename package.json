@@ -1,6 +1,6 @@
 {
   "name": "@peterw-xyz/ts-starter-cli",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "An example typescript CLI app",
   "license": "MIT",
   "author": {
@@ -10,20 +10,33 @@
   },
   "repository": "https://github.com/pwalker/ts-starter-cli",
   "type": "module",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "bin": {
+    "mycli": "./dist/cli.js"
+  },
   "scripts": {
     "dev": "tsx src/cli.ts",
+    "cli": "node dist/cli.js",
     "build": "tsdown",
     "test": "vitest run",
     "format": "prettier --write .",
     "check-format": "prettier --check .",
-    "check-exports": "attw --pack .",
     "check-types": "tsc --noEmit",
     "ci": "pnpm run check-types && pnpm run test && pnpm run build && pnpm run check-format",
     "local-release": "changeset version && changeset publish",
     "prepublishOnly": "npm run ci"
   },
+  "dependencies": {
+    "citty": "^0.1.6",
+    "cosmiconfig": "^9.0.0",
+    "defu": "^6.1.4",
+    "env-paths": "^3.0.0",
+    "ora": "^9.0.0",
+    "yoctocolors": "^2.1.2"
+  },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.2",
     "@changesets/cli": "^2.29.7",
     "@tsconfig/node22": "^22.0.2",
     "@types/node": "^24.10.1",
@@ -36,20 +49,5 @@
   "files": [
     "dist"
   ],
-  "packageManager": "pnpm@10.18.1",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
-  "main": "./dist/index.js",
-  "exports": {
-    ".": "./dist/index.js",
-    "./package.json": "./package.json"
-  },
-  "dependencies": {
-    "citty": "^0.1.6",
-    "cosmiconfig": "^9.0.0",
-    "defu": "^6.1.4",
-    "env-paths": "^3.0.0",
-    "ora": "^9.0.0",
-    "yoctocolors": "^2.1.2"
-  }
+  "packageManager": "pnpm@10.18.1"
 }
