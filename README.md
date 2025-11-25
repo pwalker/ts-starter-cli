@@ -1,9 +1,20 @@
-# ts-starter-library
+# ts-starter-cli
 
-This package is a useful template for setting up a simple typescript library. It's based on https://www.totaltypescript.com/how-to-create-an-npm-package with a couple of tweaks.
+TypeScript CLI starter template with modern tooling and best practices.
 
-Add into a turbo workspace with:
+## Features
 
-```sh
-turbo gen workspace --copy https://github.com/pwalker/ts-starter-library
-```
+- **CLI framework** - [citty](https://github.com/unjs/citty) for subcommands and argument parsing
+- **Config system** - cosmiconfig for loading user/project configs from multiple sources
+- **Bundled output** - tsdown bundles to single executable, no node_modules needed
+- **Shared arguments** - common args (e.g. `--verbose`, `--config`) available to all commands
+- **Testing** - vitest setup with example tests
+
+## Getting started
+
+- **Entry point:** `src/cli.ts` - main CLI definition and subcommand registration
+- **Example command:** `src/commands/greet.ts` - demonstrates args, config, spinners, colors
+- **Config loading:** `src/config.ts` - how to load and merge user configurations
+- **Shared args:** `src/commands/_shared.ts` - defining arguments available to all commands
+
+Run `pnpm dev greet` to try it out.
