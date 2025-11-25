@@ -1,10 +1,10 @@
 import { setTimeout } from "node:timers/promises";
-import { defineCommand } from "citty";
 import ora from "ora";
-import { green, bold } from "yoctocolors";
+import { green, bold, dim } from "yoctocolors";
 import { formatGreeting } from "../utils";
+import { defineSubcommand } from "./_shared";
 
-export default defineCommand({
+export default defineSubcommand({
   meta: {
     name: "greet",
     description: "Say hello",
@@ -17,12 +17,18 @@ export default defineCommand({
       default: "World",
     },
   },
-  async run({ args }) {
+  async run({ args }: { args: { name: string; verbose: boolean } }) {
+    const start = performance.now();
     const spinner = ora("Preparing greeting...").start();
 
     await setTimeout(1000);
 
     const message = formatGreeting(bold(args.name));
     spinner.succeed(green(message));
+
+    if (args.verbose) {
+      const elapsed = (performance.now() - start).toFixed(0);
+      console.log(dim(`  Completed in ${elapsed}ms`));
+    }
   },
 });
