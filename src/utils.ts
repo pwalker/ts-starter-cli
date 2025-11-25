@@ -1,1 +1,1 @@
-export const add = (a: number, b: number) => a + b;
+export const formatGreeting = (name: string): string => `Hello, ${name}!`;

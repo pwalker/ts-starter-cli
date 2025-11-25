@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { add } from "./utils";
+import { formatGreeting } from "./utils";
 
-describe("add", () => {
-  it("should add 2 numbers", () => {
-    const result = add(1, 2);
-    expect(result).toBe(3);
+describe("formatGreeting", () => {
+  it("should format a greeting with the given name", () => {
+    const result = formatGreeting("World");
+    expect(result).toBe("Hello, World!");
   });
 });
